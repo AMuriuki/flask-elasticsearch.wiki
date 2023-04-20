@@ -53,3 +53,5 @@ $ free -h
 # to view current memory usage
 ```
 > Enable configuring ID mapping in user namespaces, see [File sharing](https://docs.docker.com/desktop/faqs/linuxfaqs/#how-do-i-enable-file-sharing).
+
+2. [Installing Docker Desktop on Ubuntu](https://docs.docker.com/desktop/install/ubuntu/)
