@@ -1,4 +1,6 @@
-At the time of writing I am using an Ubuntu distro. To get Elastic search up and running I've opted to use Docker to run both Elasticsearch and Kibana (for data visualization & exploration). Here are the steps I am following:
+At the time of writing I am using an Ubuntu distro. To get Elastic search up and running I've opted to use Docker to run both Elasticsearch and Kibana (for data visualization & exploration). The general guide can be accessed [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/run-elasticsearch-locally.html). 
+
+The steps I followed: 
 
 1. Confirming general requirements to install Docker Desktop
 > **CPU support for virtualization:**
@@ -55,3 +57,5 @@ $ free -h
 > Enable configuring ID mapping in user namespaces, see [File sharing](https://docs.docker.com/desktop/faqs/linuxfaqs/#how-do-i-enable-file-sharing).
 
 2. [Installing Docker Desktop on Ubuntu](https://docs.docker.com/desktop/install/ubuntu/)
+
+3. [Starting Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/run-elasticsearch-locally.html#_start_elasticsearch)
