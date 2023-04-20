@@ -45,13 +45,11 @@ $ systemctl --version
 systemd 249 (249.11-0ubuntu3.7)
 +PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified
 ```
-> Gnome, KDE, or MATE Desktop environment
+> At least 4 GB of RAM
 ```bash
-# update the package index
-$ sudo apt update 
+# display the total amount of RAM as well as how much is used
+$ free -h
 
-# install GNOME
-$ sudo apt install gnome-shell
-
-# when prompted to choose the default display manager, i choose LightDM
+# to view current memory usage
 ```
+> Enable configuring ID mapping in user namespaces, see [File sharing](https://docs.docker.com/desktop/faqs/linuxfaqs/#how-do-i-enable-file-sharing).
